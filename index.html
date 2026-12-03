@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ammar EL-Meligy — Developer & AI Enthusiast Portfolio</title>
+<meta name="description" content="Portfolio of Ammar EL-Meligy: technology-focused developer building digital products with web technologies and AI.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ammar EL-Meligy — Portfolio">
+<meta property="og:description" content="Building Digital Experiences Through Technology, AI & Innovation.">
+<meta property="og:image" content="assets/images/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><a href="#top" class="logo" aria-label="Ammar EL-Meligy"><img src="assets/images/signature.png" alt="" height="38"><span>EL-Meligy</span></a><nav id="menu" aria-label="Main"></nav>
+  <button id="lang" class="lang" aria-label="Language">العربية</button></header>
+<main id="top">
+  <section class="hero">
+    <svg class="big" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#e0182e"/><stop offset=".6" stop-color="#6a0a14"/><stop offset="1" stop-color="#1a0305"/></linearGradient></defs><text x="10" y="270" textLength="980" lengthAdjust="spacingAndGlyphs" fill="url(#pg)" font-family="Impact,Haettenschweiler,Oswald,Arial Narrow,sans-serif" font-weight="900" font-size="330">PORTFOLIO</text></svg>
+    <img class="me" id="me" src="assets/images/portrait.jpg" alt="">
+    <div class="hero-t">
+      <p class="hello" id="hello"></p><h1 id="name"></h1><h2 id="role"></h2><p id="intro"></p>
+      <p class="avail"><i></i><span id="avail"></span></p>
+      <div class="row"><a class="btn red" id="cv" href="#"></a><a class="btn" id="cm" href="#contact"></a></div>
+      <div class="row" id="heroSocial"></div>
+    </div>
+    <aside class="hstats"><p id="headline" class="tl"></p><div id="stats-grid"></div></aside>
+  </section>
+  <section id="projects" class="panel"><h3 id="projT"></h3><div class="grid" id="projects-grid"></div></section>
+  <section id="about" class="panel"><h3 id="aboutT"></h3><button class="card wide" id="aboutBtn"></button></section>
+  <section class="panel three" id="skills">
+    <div><h3 id="eduT"></h3><div id="edu-list"></div><h3 id="skillT" class="sub"></h3><div class="row" id="skills-grid"></div><h3 id="expT" class="sub"></h3><div id="exp-list"></div></div>
+    <div id="process"><h3 id="procT"></h3><ol class="proc" id="proc"></ol></div>
+    <div class="quote"><blockquote id="quote"></blockquote><img class="sig" src="assets/images/signature.png" alt="" width="60"></div>
+  </section>
+  <section id="contact" class="contact"><div><h3 id="workT"></h3><p id="workP"></p><a class="btn red" id="avail2" href="#"></a></div><div class="clist" id="contact-grid"></div></section>
+</main>
+<footer><b id="fname"></b><p id="closing"></p><div class="row" id="fsocial"></div><p>© <span id="yr"></span></p><a href="#top" id="up" class="btn"></a></footer>
+<div class="modal" id="modal" hidden><div class="glass" role="dialog" aria-modal="true" aria-labelledby="mt"><button class="x" id="mx">×</button><div id="mb"></div></div></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
